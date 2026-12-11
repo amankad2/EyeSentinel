@@ -1,0 +1,7 @@
+{
+  "best_epoch": 15,
+  "best_validation_macro_f1": 0.3734707340653129,
+  "epochs_completed": 20,
+  "backbone_unchanged": true,
+  "checkpoint_path": "/content/drive/MyDrive/EyeSentinel/outputs/frozen_backbone_runs/20261201_011624_066444_UTC/best_model.pt"
+}

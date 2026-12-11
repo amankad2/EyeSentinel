@@ -1,0 +1,3 @@
+model,best_epoch,validation_accuracy,validation_macro_f1
+Full fine-tuning,9,0.6473429951690821,0.5506070427715618
+Frozen backbone,15,0.4830917874396135,0.3734707340653129
