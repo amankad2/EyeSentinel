@@ -1,0 +1,11 @@
+{
+  "best_epoch": 6,
+  "best_validation_macro_f1": 0.5346703902340543,
+  "best_validation_accuracy": 0.6166666666666667,
+  "epochs_completed": 11,
+  "stopped_early": true,
+  "training_images": 858,
+  "validation_images": 180,
+  "checkpoint": "/content/drive/MyDrive/EyeSentinel/outputs/curated_model_runs/20261205_211736_433318_UTC/best_model.pt",
+  "test_evaluated_in_this_run": false
+}
