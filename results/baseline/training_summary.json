@@ -1,0 +1,6 @@
+{
+  "best_epoch": 9,
+  "best_validation_macro_f1": 0.5506070427715618,
+  "epochs_completed": 14,
+  "checkpoint_path": "/content/drive/MyDrive/EyeSentinel/outputs/baseline_runs/20261125_160637_017138_UTC/best_model.pt"
+}

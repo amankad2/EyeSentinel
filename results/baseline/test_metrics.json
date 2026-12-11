@@ -1,0 +1,6 @@
+{
+  "checkpoint_epoch": 9,
+  "test_images": 208,
+  "accuracy": 0.6201923076923077,
+  "macro_f1": 0.45907215713823285
+}
