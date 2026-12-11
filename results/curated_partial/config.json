@@ -1,0 +1,64 @@
+{
+  "model": "resnet18",
+  "pretrained_weights": "IMAGENET1K_V1",
+  "fine_tuning": "layer4_and_fc",
+  "class_to_idx": {
+    "amebic": 0,
+    "bacterial": 1,
+    "fungal": 2,
+    "noninfectious": 3,
+    "normal": 4,
+    "viral": 5
+  },
+  "training_class_counts": {
+    "amebic": 150,
+    "bacterial": 97,
+    "fungal": 91,
+    "noninfectious": 97,
+    "normal": 258,
+    "viral": 165
+  },
+  "class_weights": [
+    0.95333331823349,
+    1.4742268323898315,
+    1.5714285373687744,
+    1.4742268323898315,
+    0.5542635917663574,
+    0.8666666746139526
+  ],
+  "seed": 42,
+  "batch_size": 32,
+  "image_size": 224,
+  "resize": "aspect_ratio_preserving_padding",
+  "training_augmentation": "horizontal_flip_p0.5",
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "optimizer": "AdamW",
+  "learning_rate": {
+    "layer4": 1e-05,
+    "fc": 0.0001
+  },
+  "weight_decay": 0.0001,
+  "max_epochs": 20,
+  "early_stopping_patience": 5,
+  "selection_metric": "validation_macro_f1",
+  "split_manifest": "/content/drive/MyDrive/EyeSentinel/outputs/curated_model_runs/20261205_211736_433318_UTC/split_manifest.csv",
+  "split_manifest_sha256": "2af17a288dc8954e6b23ed165179e2f6e58855a5a72ad5396b2dc2d25519d54c",
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130",
+  "experiment": "curated_data_partial_fine_tuning",
+  "baseline_run_directory": "/content/drive/MyDrive/EyeSentinel/outputs/baseline_runs/20261125_160637_017138_UTC",
+  "num_workers": 0,
+  "test_policy": "original_test_unchanged",
+  "frozen_batch_normalization": "all_layers_before_layer4",
+  "comparison_full_run_directory": "/content/drive/MyDrive/EyeSentinel/outputs/curated_model_runs/20261205_211736_433318_UTC",
+  "trainable_parameters": 8396806
+}

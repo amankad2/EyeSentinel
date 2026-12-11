@@ -1,0 +1,7 @@
+{
+  "samples": 2000,
+  "seed": 42,
+  "method": "paired_class_stratified_percentile_bootstrap",
+  "confidence_level": 0.95,
+  "validation_images": 180
+}

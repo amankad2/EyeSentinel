@@ -1,0 +1,4 @@
+model,validation_images,accuracy,macro_f1
+original_baseline,180,0.6444444444444445,0.5651259934602397
+curated_full_fine_tuning,180,0.6166666666666667,0.5346703902340543
+curated_partial_fine_tuning,180,0.55,0.4685729369358782
