@@ -1,0 +1,32 @@
+audit_id,split,submitted_decision,submitted_reason,corrected_decision,corrected_reason,reviewer
+EW_27368,train,keep,,keep,"Cornea is centered and visible, with a broad area of opacity discernible despite low resolution. Glare does not obscure the entire cornea.",AM
+EW_27372,train,keep,,keep,"Cornea, iris, and pupil remain visible despite low resolution. Localized glare obscures only part of the cornea.",AM
+EW_27445,train,keep,,keep,Cornea is centered and largely visible despite low resolution. Localized central glare leaves most of the corneal region unobstructed.,AM
+EW_27446,train,keep,,keep,Cornea is centered and largely visible despite low resolution. A small central reflection obscures only a limited area.,AM
+EW_27447,train,keep,,keep,Cornea is largely visible despite low resolution and localized brightness. Most of the corneal region remains unobstructed.,AM
+EW_27927,train,keep,,keep,"Single eye is clearly framed with visible iris and pupil detail. Localized reflection does not obscure most of the corneal region, and no text or arrows cover the eye.",AM
+EW_27928,train,keep,,keep,"Single eye is in focus with visible iris and pupil detail despite an upward gaze. Reflections are localized, with no text or arrows obscuring the eye.",AM
+EW_27935,train,keep,,keep,"Corneal region is largely visible despite low resolution and slight blur. A small reflection obscures only a limited area, with no overlaid text or arrows.",AM
+EW_27942,train,keep,,keep,"Single eye is sharply focused with clear iris and pupil detail. Reflections cover only part of the corneal region, with no obstructing text or arrows.",AM
+EW_27994,train,exclude,blue/green lighting,keep,Corneal region and green staining pattern remain visible under blue illumination. Localized reflection and a small corner panel label do not obscure most of the cornea.,AM
+EW_28030,train,exclude,lighting is off,keep,"Cornea is centered and largely visible, with broad surface features discernible despite a green color cast and some softness. Localized glare does not obscure most of the cornea.",AM
+EW_28039,train,exclude,Detail remains visible within the illuminated corneal region despite uneven lighting and graininess. The watermark sits outside this region.,keep,Detail remains visible within the illuminated corneal region despite uneven lighting and graininess. The bright slit and peripheral watermark do not obscure the visible circular feature.,AM
+EW_28050,train,keep,,keep,Cornea is centered and largely visible despite low resolution and softness. Localized central brightness leaves the surrounding corneal region unobstructed.,AM
+EW_28051,train,keep,,keep,"Cornea is centered and largely visible despite low resolution. Small central reflections obscure only a limited area, leaving the surrounding corneal region visible.",AM
+EW_28053,train,keep,,keep,"Cornea is largely visible, with broad areas of opacity discernible despite low resolution. Small reflections do not obscure the entire corneal region.",AM
+EW_28980,train,exclude,blue/green lighting,keep,Corneal surface and green staining pattern are visible under blue illumination. Uneven lighting and localized reflections do not obscure the main stained region.,AM
+EW_29005,train,exclude,blue lighting,keep,Corneal surface patterns remain discernible despite dim blue illumination. A localized reflection does not obscure the central corneal region.,AM
+EW_32140,train,keep,,keep,"Single eye is in focus with visible iris and pupil detail. Eyelashes partly cover the upper corneal edge, but most of the corneal region remains visible without obstructing text or arrows.",AM
+EW_27444,validation,keep,,keep,"Cornea is centered and largely visible, with broad opacity discernible despite low resolution. Central brightness limits fine detail but does not obscure the entire corneal region.",AM
+EW_27449,validation,keep,,keep,Cornea is centered with a broad area of opacity visible despite limited resolution. Localized reflection does not obscure most of the corneal region.,AM
+EW_27929,validation,keep,,keep,Single eye is clearly framed with visible iris and pupil detail despite limited resolution. Localized reflection leaves most of the corneal region unobstructed.,AM
+EW_27932,validation,keep,,keep,"Single eye is sharply focused with clear iris and pupil detail. Bright reflections obscure lateral portions of the cornea, while the central region remains visible.",AM
+EW_27934,validation,keep,,keep,Single eye is centered with visible iris and pupil boundaries despite low resolution. Small reflections obscure only a limited area of the corneal region.,AM
+EW_27938,validation,keep,,keep,Corneal region is largely visible with distinct iris and pupil boundaries despite low resolution. A small reflection obscures only a limited area.,AM
+EW_27982,validation,keep,,keep,Visible corneal region is sufficiently focused to show surface detail and vessels despite partial framing. Localized glare does not obscure the main area of interest.,AM
+EW_27995,validation,exclude,blue/green lighting,exclude,"An overlaid red arrow covers part of the corneal region and points directly to the stained area, introducing an annotation artifact.",AM
+EW_28026,validation,keep,,keep,"Central corneal region is in focus with visible surface patterns. A localized reflection leaves most of the central region unobstructed, with no overlaid text or arrows.",AM
+EW_28052,validation,keep,,keep,Corneal region remains visible despite low resolution and softness. Localized reflections do not obscure most of the region.,AM
+EW_27936,test,keep,,keep,Corneal region is centered and largely visible despite low resolution. A small reflection obscures only a limited area.,AM
+EW_28033,test,exclude,"Corneal detail is discernible beside the slit illumination, despite localized glare and dark surroundings.",keep,Corneal detail remains visible beside the bright slit illumination. Localized glare and dark surroundings do not obscure the entire corneal region.,AM
+EW_30835,test,exclude,Corneal texture is discernible within the illuminated region despite low resolution. The reflections and small panel label do not obscure that region.,keep,Texture remains visible within the illuminated corneal region despite low resolution. Bright reflections and the small panel label lie outside this region.,AM

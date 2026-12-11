@@ -1,0 +1,192 @@
+audit_id,split,quality_decision,quality_reason
+EW_27367,train,keep,"Most of the cornea is visible, with discernible central detail despite soft resolution and localized bright reflections."
+EW_27368,train,keep,"Cornea is centered and visible, with a broad area of opacity discernible despite low resolution. Glare does not obscure the entire cornea."
+EW_27372,train,keep,"Cornea, iris, and pupil remain visible despite low resolution. Localized glare obscures only part of the cornea."
+EW_27373,train,keep,"Most of the cornea is visible, with discernible central texture and boundaries despite low resolution and a small localized reflection."
+EW_27444,validation,keep,"Cornea is centered and largely visible, with broad opacity discernible despite low resolution. Central brightness limits fine detail but does not obscure the entire corneal region."
+EW_27445,train,keep,Cornea is centered and largely visible despite low resolution. Localized central glare leaves most of the corneal region unobstructed.
+EW_27446,train,keep,Cornea is centered and largely visible despite low resolution. A small central reflection obscures only a limited area.
+EW_27447,train,keep,Cornea is largely visible despite low resolution and localized brightness. Most of the corneal region remains unobstructed.
+EW_27449,validation,keep,Cornea is centered with a broad area of opacity visible despite limited resolution. Localized reflection does not obscure most of the corneal region.
+EW_27451,train,exclude,small and coloring is off
+EW_27452,train,exclude,flash causing glare on image
+EW_27926,train,exclude,cornea not focus of image
+EW_27927,train,keep,"Single eye is clearly framed with visible iris and pupil detail. Localized reflection does not obscure most of the corneal region, and no text or arrows cover the eye."
+EW_27928,train,keep,"Single eye is in focus with visible iris and pupil detail despite an upward gaze. Reflections are localized, with no text or arrows obscuring the eye."
+EW_27929,validation,keep,Single eye is clearly framed with visible iris and pupil detail despite limited resolution. Localized reflection leaves most of the corneal region unobstructed.
+EW_27930,validation,exclude,side angle image and light glare
+EW_27931,train,exclude,eye illustration
+EW_27932,validation,keep,"Single eye is sharply focused with clear iris and pupil detail. Bright reflections obscure lateral portions of the cornea, while the central region remains visible."
+EW_27933,train,exclude,eye illustration
+EW_27934,validation,keep,Single eye is centered with visible iris and pupil boundaries despite low resolution. Small reflections obscure only a limited area of the corneal region.
+EW_27935,train,keep,"Corneal region is largely visible despite low resolution and slight blur. A small reflection obscures only a limited area, with no overlaid text or arrows."
+EW_27937,train,exclude,side angle image and light glare
+EW_27938,validation,keep,Corneal region is largely visible with distinct iris and pupil boundaries despite low resolution. A small reflection obscures only a limited area.
+EW_27939,train,exclude,two eyes in image not focused on cornea
+EW_27940,train,exclude,two eyes in image not focused on cornea
+EW_27941,train,exclude,two eyes in image not focused on cornea
+EW_27942,train,keep,"Single eye is sharply focused with clear iris and pupil detail. Reflections cover only part of the corneal region, with no obstructing text or arrows."
+EW_27944,train,exclude,full eye not in frame and glare
+EW_27982,validation,keep,Visible corneal region is sufficiently focused to show surface detail and vessels despite partial framing. Localized glare does not obscure the main area of interest.
+EW_27983,validation,exclude,green lighting makes cornea attributes not discernable
+EW_27984,train,keep,"The cornea fills most of the frame, with visible boundaries and surface features despite localized bright reflections and soft detail."
+EW_27986,train,exclude,cornea fills full frame and text over it
+EW_27987,train,keep,"The corneal region fills most of the frame, with visible surface features and surrounding vessels despite soft detail and small reflections."
+EW_27991,train,exclude,The illuminated corneal region shows visible staining and surrounding detail despite partial framing and shadow on the left.
+EW_27994,train,keep,Corneal region and green staining pattern remain visible under blue illumination. Localized reflection and a small corner panel label do not obscure most of the cornea.
+EW_27995,validation,exclude,"An overlaid red arrow covers part of the corneal region and points directly to the stained area, introducing an annotation artifact."
+EW_28002,train,exclude,"side angle, dark lighting"
+EW_28014,validation,exclude,image tilted and has border
+EW_28019,train,exclude,half image cut off and duplicate
+EW_28020,train,keep,Cornea visible with sufficient detail for review
+EW_28023,train,exclude,very grainy image
+EW_28026,validation,keep,"Central corneal region is in focus with visible surface patterns. A localized reflection leaves most of the central region unobstructed, with no overlaid text or arrows."
+EW_28029,train,exclude,cornea not visible at all
+EW_28030,train,keep,"Cornea is centered and largely visible, with broad surface features discernible despite a green color cast and some softness. Localized glare does not obscure most of the cornea."
+EW_28034,train,exclude,"Corneal features remain visible despite graininess and localized reflections. The small watermark lies along the bottom edge, outside the central cornea."
+EW_28039,train,keep,Detail remains visible within the illuminated corneal region despite uneven lighting and graininess. The bright slit and peripheral watermark do not obscure the visible circular feature.
+EW_28040,validation,exclude,side angle with dark lighting
+EW_28043,train,exclude,half of cornea cut off
+EW_28050,train,keep,Cornea is centered and largely visible despite low resolution and softness. Localized central brightness leaves the surrounding corneal region unobstructed.
+EW_28051,train,keep,"Cornea is centered and largely visible despite low resolution. Small central reflections obscure only a limited area, leaving the surrounding corneal region visible."
+EW_28052,validation,keep,Corneal region remains visible despite low resolution and softness. Localized reflections do not obscure most of the region.
+EW_28053,train,keep,"Cornea is largely visible, with broad areas of opacity discernible despite low resolution. Small reflections do not obscure the entire corneal region."
+EW_28224,train,exclude,text on cornea
+EW_28239,train,keep,The central cornea is clearly visible despite the small image size
+EW_28256,train,keep,Cornea is in focus and mostly visible
+EW_28271,validation,keep,"The central corneal region is visible and reasonably focused, with limited glare despite partial upper-eyelid coverage."
+EW_28299,train,keep,"The corneal region is fully framed and reasonably focused, with a localized reflection on the left that leaves most of the region unobscured."
+EW_28372,train,exclude,text on eye
+EW_28666,train,keep,"Most of the cornea is visible, with discernible central features and boundaries despite soft detail and a small localized reflection."
+EW_28678,train,keep,"Most of the cornea is visible, with discernible central detail despite soft resolution and a small reflection in the lower-right region."
+EW_28687,train,exclude,horse eye
+EW_28750,train,keep,Central corneal features remain discernible despite soft focus and dim lighting. A bright reflection is confined mainly to the left edge.
+EW_28781,train,exclude,animal eye
+EW_28784,train,keep,Central corneal detail remains visible at 250 Ã— 188 pixels despite partial eyelid coverage and a small reflection.
+EW_28793,train,exclude,eye illustration
+EW_28980,train,keep,Corneal surface and green staining pattern are visible under blue illumination. Uneven lighting and localized reflections do not obscure the main stained region.
+EW_28983,train,keep,The green pattern is visible across the exposed central cornea despite partial coverage by the upper eyelid.
+EW_29002,train,exclude,small image and lighting
+EW_29005,train,keep,Corneal surface patterns remain discernible despite dim blue illumination. A localized reflection does not obscure the central corneal region.
+EW_29006,train,exclude,"two eyes in image, cornea not main focus"
+EW_29011,validation,exclude,eye illustration
+EW_29021,train,exclude,small image and glare
+EW_29027,validation,exclude,some of cornea cut off and dark lighting
+EW_29029,train,exclude,"glare, duplicate"
+EW_29039,train,keep,"Most of the cornea is clearly framed, with visible texture and surrounding vessels despite a localized reflection. The panel label sits outside the cornea."
+EW_29043,train,keep,Corneal detail is visible in the illuminated region. The SLIT and R labels sit outside the cornea.
+EW_29054,validation,keep,Central cornea visible despite tight cropping
+EW_29069,train,exclude,dark lighting
+EW_29497,train,keep,Cornea fills the frame and has enough visible detail for review
+EW_29566,train,exclude,some of cornea cut off with dark lighting
+EW_29617,train,keep,"Most of the cornea is visible, with central features distinguishable despite soft focus and a localized reflection. The panel label lies outside the central corneal region."
+EW_29645,train,exclude,"glare, overexposure"
+EW_29656,train,exclude,some of cornea cut off
+EW_30079,train,keep,Central cornea visible with enough detail for review
+EW_30093,validation,keep,"The cornea is well framed, and the branching green staining patterns are clearly visible. Localized reflections on the left do not obscure these surface details."
+EW_30096,train,exclude,"blue illumination, cornea not discernable"
+EW_30134,train,exclude,"cornea cut off, blue light"
+EW_30155,train,exclude,"cornea cut off, dark lighting"
+EW_30193,train,keep,"Most of the cornea is visible, with central features and their boundaries distinguishable despite soft focus. Localized reflections obscure only a small portion of the corneal surface."
+EW_30197,train,exclude,text on cornea
+EW_30198,validation,exclude,"cornea cut off, bright illumination band on the right."
+EW_30218,train,exclude,"cornea cut off, text"
+EW_30235,train,exclude,"cornea cut off, blue glare"
+EW_30237,train,keep,"The cornea fills the frame, and central detail remains visible despite glare along the right edge"
+EW_30238,train,exclude,"cornea not discernable, blue light"
+EW_30245,train,exclude,"cornea cut off, glare, text"
+EW_30246,train,exclude,glare on eye
+EW_30248,train,exclude,"cornea not discernable, blue lighting"
+EW_30371,validation,exclude,"full face, cornea not focus"
+EW_30373,train,exclude,"two eyes in image, cornea not focus"
+EW_30374,train,exclude,full face image
+EW_30379,validation,exclude,"two eyes in image, cornea not in focus"
+EW_30380,train,exclude,"eye lid closed, cornea not visible"
+EW_30384,validation,exclude,heavy text
+EW_30385,train,exclude,heavy text
+EW_30392,train,exclude,text on cornea
+EW_30396,train,exclude,heavy text
+EW_30404,train,exclude,"cornea cut off, multiple eyes"
+EW_30407,train,exclude,"illustration, text"
+EW_30411,validation,exclude,two eyes in image
+EW_30413,train,exclude,multiple eyes in image
+EW_30418,train,exclude,illustration
+EW_30420,train,exclude,horse eye
+EW_30432,train,exclude,"two eyes in image, cornea not focus"
+EW_30436,train,exclude,"illustration, text"
+EW_30438,validation,exclude,multiple eyes in image
+EW_30441,train,exclude,"illustration, text"
+EW_30442,train,exclude,illustration
+EW_30445,train,exclude,multiple eyes in image
+EW_30446,train,exclude,"illustration, text"
+EW_30450,train,exclude,"two eyes in image, cornea not focus"
+EW_30452,validation,exclude,cornea not focus
+EW_30454,validation,exclude,heavy text
+EW_30456,train,exclude,"text, multiple eyes"
+EW_30460,train,exclude,glare on eye
+EW_30464,validation,exclude,full face
+EW_30465,validation,exclude,heavy text
+EW_30467,train,exclude,illustration
+EW_30478,train,exclude,"illustration, heavy text"
+EW_30480,validation,exclude,heavy text
+EW_30489,train,exclude,"full face, heavy text"
+EW_30491,train,exclude,"two eyes in image, cornea not focus, duplicate"
+EW_30492,train,exclude,"illustration, duplicate"
+EW_30494,validation,exclude,multiple eyes
+EW_30497,train,exclude,full face image
+EW_30499,train,exclude,"two eyes in image, cornea not focus"
+EW_30503,train,exclude,"full face, text"
+EW_30510,train,exclude,text on eye
+EW_30514,train,exclude,"heavy text, full face"
+EW_30528,train,exclude,"full body, no cornea in view"
+EW_30535,train,exclude,normal eye vs cataract
+EW_30536,train,exclude,"full face, orange blocking eye"
+EW_30541,train,exclude,"full body, heavy text"
+EW_30547,train,exclude,"illustration, text"
+EW_30553,train,exclude,"text, full body, no cornea in view"
+EW_30561,train,exclude,"full face, duplicate"
+EW_30564,train,exclude,normal vs not normal illustration
+EW_30565,validation,exclude,"no eye even in this picture, just glasses"
+EW_30567,train,exclude,"eyes closed, no cornea in view"
+EW_30570,train,exclude,"side angle, text"
+EW_30573,train,exclude,full face image
+EW_30575,validation,exclude,full face image
+EW_30580,train,exclude,full body
+EW_30584,train,exclude,"cornea not in focus, illustration"
+EW_30585,train,exclude,"illustration, text"
+EW_30587,train,exclude,"multiple eyes, text"
+EW_30589,train,exclude,"full face image, cornea not focus"
+EW_30591,validation,exclude,"multiple eyes, text"
+EW_30594,train,exclude,"full face, duplicate"
+EW_30595,train,exclude,text on eye
+EW_30596,train,keep,Cornea mostly visible and in focus
+EW_30598,validation,exclude,cornea cut off
+EW_30600,train,exclude,multiple eyes in image
+EW_30601,train,exclude,"two eyes in image, cornea not focus"
+EW_30605,train,exclude,"illustration, text"
+EW_30610,train,exclude,multiple eyes in image
+EW_30611,train,exclude,"illustration, heavy text"
+EW_30614,validation,exclude,"two eyes in image, cornea not in focus"
+EW_30615,validation,exclude,"text, multiple eyes"
+EW_30619,train,exclude,"multiple eyes, cornea not focus"
+EW_30622,train,exclude,"full face, lemon blocking eye"
+EW_30626,train,exclude,full face
+EW_30630,train,exclude,illustration
+EW_30633,train,exclude,text on cornea
+EW_30634,validation,exclude,"illustration, text"
+EW_30636,train,exclude,"eye closed, cornea not visible"
+EW_30638,train,exclude,"illustration, text"
+EW_30645,train,exclude,"eye closed, cornea not visible"
+EW_30647,train,exclude,"illustration, text"
+EW_30817,train,exclude,"cornea cut off, blue glare"
+EW_30833,train,keep,"Most of the cornea is visible, with its boundary and surrounding tissue distinguishable despite soft focus and uneven illumination. Reflections are localized, and the panel label lies outside the eye."
+EW_30850,train,keep,Most of the cornea is visible despite soft detail at 237 Ã— 178 pixels.
+EW_30855,train,exclude,"cornea cut off, dark light, glare"
+EW_30872,train,exclude,cornea cut off
+EW_30907,train,exclude,cornea cut off
+EW_30974,train,exclude,cornea cut off
+EW_31011,validation,exclude,text on eye
+EW_31039,train,keep,"The cornea is well framed, with central detail and boundaries visible despite uneven illumination and a localized reflection on the right. The panel label lies outside the cornea."
+EW_31055,validation,keep,"The cornea fills most of the frame, with central texture and feature boundaries distinguishable despite mild softness. Reflections are localized mainly to the right, leaving most of the central region visible."
+EW_32140,train,keep,"Single eye is in focus with visible iris and pupil detail. Eyelashes partly cover the upper corneal edge, but most of the corneal region remains visible without obstructing text or arrows."
+FE_6e4fcdd59b1fd1e3f10b,train,keep,"The eye is clearly framed, with visible iris detail and surrounding vessels. A localized ring-shaped reflection leaves most of the corneal region unobscured."

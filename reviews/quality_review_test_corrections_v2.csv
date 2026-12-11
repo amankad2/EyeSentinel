@@ -1,0 +1,4 @@
+audit_id,split,submitted_decision,submitted_reason,corrected_decision,corrected_reason,reviewer
+EW_27936,test,keep,,keep,Corneal region is centered and largely visible despite low resolution. A small reflection obscures only a limited area.,AM
+EW_28033,test,exclude,"Corneal detail is discernible beside the slit illumination, despite localized glare and dark surroundings.",keep,Corneal detail remains visible beside the bright slit illumination. Localized glare and dark surroundings do not obscure the entire corneal region.,AM
+EW_30835,test,exclude,Corneal texture is discernible within the illuminated region despite low resolution. The reflections and small panel label do not obscure that region.,keep,Texture remains visible within the illuminated corneal region despite low resolution. Bright reflections and the small panel label lie outside this region.,AM
