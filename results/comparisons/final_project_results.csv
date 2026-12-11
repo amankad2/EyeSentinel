@@ -1,0 +1,7 @@
+model,evaluation_set,images,accuracy,macro_f1,result_source
+Full fine-tuning — original data,Original validation,207,0.6473429951690821,0.550607,previously reported notebook output
+Frozen backbone — original data,Original validation,207,0.4830917874396135,0.3735,previously reported notebook output
+Full fine-tuning — original data,Original test,208,0.6201923076923077,0.459072,previously reported notebook output
+original_baseline,Curated common validation,180,0.6444444444444445,0.5651259934602397,saved common-validation comparison
+curated_full_fine_tuning,Curated common validation,180,0.6166666666666667,0.5346703902340543,saved common-validation comparison
+curated_partial_fine_tuning,Curated common validation,180,0.55,0.4685729369358782,saved common-validation comparison

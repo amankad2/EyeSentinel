@@ -1,0 +1,5 @@
+comparison,metric,difference,lower_95,upper_95
+curated_full_fine_tuning minus original_baseline,accuracy,-0.02777777777777779,-0.08333333333333337,0.02777777777777779
+curated_full_fine_tuning minus original_baseline,macro_f1,-0.030455603226185457,-0.1039595433054093,0.0403428384256409
+curated_partial_fine_tuning minus original_baseline,accuracy,-0.09444444444444444,-0.1611111111111111,-0.02777777777777779
+curated_partial_fine_tuning minus original_baseline,macro_f1,-0.09655305652436152,-0.17664890336682787,-0.016382879669927713
